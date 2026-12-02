@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "pvp-winlock",
+	"version": "${version}",
+	"name": "PvP WinLock",
+	"description": "Disables the Windows key during active gameplay so stray hits near Left Alt during PvP never minimize your game or open the Start Menu.",
+	"authors": [
+		"Cinderic"
+	],
+	"license": "MIT",
+	"icon": "assets/pvp-winlock/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.cinderic.pvpwinlock.client.PvpWinLockClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
